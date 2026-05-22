@@ -1,0 +1,8 @@
+{
+  "/api/save-theme/route": "app/api/save-theme/route.js",
+  "/dashboard/builder/page": "app/dashboard/builder/page.js",
+  "/[storeSlug]/page": "app/[storeSlug]/page.js",
+  "/dashboard/marketplace/page": "app/dashboard/marketplace/page.js",
+  "/login/page": "app/login/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}

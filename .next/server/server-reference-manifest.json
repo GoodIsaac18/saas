@@ -1,0 +1,97 @@
+{
+  "node": {
+    "4048c57a4926597024db0950cd712450fdea9a3c20": {
+      "workers": {
+        "app/dashboard/builder/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cbuilder%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%224048c57a4926597024db0950cd712450fdea9a3c20%22%2C%22exportedName%22%3A%22saveThemeAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cbuilder%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/builder/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\dashboard\\builder\\actions.ts",
+      "exportedName": "saveThemeAction"
+    },
+    "0016af665e7e90f02863291c0dde40ca32364ac0dd": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220016af665e7e90f02863291c0dde40ca32364ac0dd%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224098e33815eb212df8ef180da1052e10e0e7336f41%22%2C%22exportedName%22%3A%22signInAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240a870d54d985d38d0fca553cf62220e7c225469d2%22%2C%22exportedName%22%3A%22signUpAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/login/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\login\\actions.ts",
+      "exportedName": "signOutAction"
+    },
+    "4098e33815eb212df8ef180da1052e10e0e7336f41": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220016af665e7e90f02863291c0dde40ca32364ac0dd%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224098e33815eb212df8ef180da1052e10e0e7336f41%22%2C%22exportedName%22%3A%22signInAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240a870d54d985d38d0fca553cf62220e7c225469d2%22%2C%22exportedName%22%3A%22signUpAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/login/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\login\\actions.ts",
+      "exportedName": "signInAction"
+    },
+    "40a870d54d985d38d0fca553cf62220e7c225469d2": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220016af665e7e90f02863291c0dde40ca32364ac0dd%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224098e33815eb212df8ef180da1052e10e0e7336f41%22%2C%22exportedName%22%3A%22signInAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240a870d54d985d38d0fca553cf62220e7c225469d2%22%2C%22exportedName%22%3A%22signUpAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Clogin%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/login/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\login\\actions.ts",
+      "exportedName": "signUpAction"
+    },
+    "0004134b9208f23dea540a4176575a9e6d5178b261": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220004134b9208f23dea540a4176575a9e6d5178b261%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224046c271f88ad7696a4f1b5550b6bd6116a2c86bb6%22%2C%22exportedName%22%3A%22switchTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240acfbbc5fc164b3e7f8a1418a8b21157e3c924849%22%2C%22exportedName%22%3A%22createTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\dashboard\\actions.ts",
+      "exportedName": "signOutAction"
+    },
+    "4046c271f88ad7696a4f1b5550b6bd6116a2c86bb6": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220004134b9208f23dea540a4176575a9e6d5178b261%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224046c271f88ad7696a4f1b5550b6bd6116a2c86bb6%22%2C%22exportedName%22%3A%22switchTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240acfbbc5fc164b3e7f8a1418a8b21157e3c924849%22%2C%22exportedName%22%3A%22createTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\dashboard\\actions.ts",
+      "exportedName": "switchTenantAction"
+    },
+    "40acfbbc5fc164b3e7f8a1418a8b21157e3c924849": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%2C%5B%7B%22id%22%3A%220004134b9208f23dea540a4176575a9e6d5178b261%22%2C%22exportedName%22%3A%22signOutAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%224046c271f88ad7696a4f1b5550b6bd6116a2c86bb6%22%2C%22exportedName%22%3A%22switchTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%2C%7B%22id%22%3A%2240acfbbc5fc164b3e7f8a1418a8b21157e3c924849%22%2C%22exportedName%22%3A%22createTenantAction%22%2C%22filename%22%3A%22..%2FC%3A%5C%5CUsers%5C%5CUsuary%5C%5CDesktop%5C%5CNueva%20carpeta%20(2)%5C%5Csrc%5C%5Capp%5C%5Cdashboard%5C%5Cactions.ts%22%7D%5D%5D%5D&__client_imported__=!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "rsc"
+      },
+      "filename": "../C:\\Users\\Usuary\\Desktop\\Nueva carpeta (2)\\src\\app\\dashboard\\actions.ts",
+      "exportedName": "createTenantAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "uY/YhKtrr+vX9qq2uOt1iXL1yifo7D+j3c3gp7/1Ct4="
+}
